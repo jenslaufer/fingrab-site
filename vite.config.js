@@ -40,7 +40,9 @@ export default defineConfig({
     tailwindcss()],
   // vite-ssg reads this block.
   ssgOptions: {
-    includedRoutes: prerenderRoutes,
+    // /goodbye is prerendered for a clean 200, but gets no Markdown twin: it
+    // is the uninstall survey, noindex, nothing for a crawler to read.
+    includedRoutes: () => [...prerenderRoutes(), '/goodbye'],
     // GitHub Pages SPA fallback: any deep link that lacks a prerendered
     // file serves 404.html, which boots the SPA instead of hard-404ing.
     onFinished() {
