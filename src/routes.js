@@ -50,6 +50,12 @@ export const routes = [
         component: () => import('./components/BlogArticle.vue'),
     },
     {
+        // Opened by the extension after uninstall. noindex, not in the sitemap.
+        path: '/goodbye',
+        alias: '/goodbye.html',
+        component: () => import('./components/Goodbye.vue'),
+    },
+    {
         path: '/:pathMatch(.*)*',
         redirect: '/',
     },
