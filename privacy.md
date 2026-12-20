@@ -4,7 +4,7 @@
 
 Source: https://fingrab.app/privacy
 
-Last updated: March 5, 2026
+Last updated: December 20, 2026
 
 # FinGrab
 
@@ -48,15 +48,17 @@ Payment status for the paid tier is managed by ExtPay ([extensionpay.com](https:
 
 FinGrab contains no analytics, crash reporting, advertising SDKs, or any other tracking mechanism. No usage data is collected in any form.
 
+This website, fingrab.app, is different: it loads Microsoft Advertising's Universal Event Tracking (UET) to measure our ad campaigns. UET sets cookies, and Microsoft receives your IP address, browser details, the pages you visit and any click on a link to the Chrome Web Store. When you uninstall FinGrab, your browser opens fingrab.app/goodbye; if you click a reason there, that answer is sent to UET as well. The extension itself sends nothing — not how many files you exported, not whether you paid. You can block these cookies in your browser or limit ad personalisation in Microsoft's ad settings. Microsoft processes this data under its [privacy statement](https://privacy.microsoft.com/privacystatement).
+
 ### 6\. Data Retention
 
-Because FinGrab collects no personal data, there is nothing to retain or delete on our side. Exported CSV files are saved to your local device and remain fully under your control.
+Because the FinGrab extension collects no personal data, there is nothing to retain or delete on our side. Data collected on this website by UET is retained by Microsoft (Section 5). Exported CSV files are saved to your local device and remain fully under your control.
 
 ### 7\. Your Rights (GDPR)
 
-If you are located in the European Economic Area, you have rights under the General Data Protection Regulation (GDPR) including access, rectification, erasure, restriction, portability, and the right to object. Because FinGrab processes no personal data, these rights have no practical application to FinGrab's own operations.
+If you are located in the European Economic Area, you have rights under the General Data Protection Regulation (GDPR) including access, rectification, erasure, restriction, portability, and the right to object. The FinGrab extension processes no personal data, so for the extension these rights have no practical application. For data collected on this website through UET, you can exercise them with us or with Microsoft.
 
-For data processed by Yahoo Finance or ExtPay, please contact those services directly via their respective privacy policies linked in Section 4.
+For data processed by Yahoo Finance, ExtPay or Microsoft, please contact those services directly via their respective privacy policies linked in Section 4.
 
 ### 8\. Children's Privacy
 
