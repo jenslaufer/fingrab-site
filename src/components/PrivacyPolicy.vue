@@ -114,13 +114,15 @@
                 </p>
                 <p class="mt-4">
                     This website, fingrab.app, is different: it loads Microsoft Advertising's
-                    Universal Event Tracking (UET) to measure our ad campaigns. Microsoft receives
-                    your visit and, if you click "Add to Chrome", that click. When you uninstall
-                    FinGrab, your browser opens fingrab.app/goodbye; if you click a reason there,
-                    that answer is sent to UET as well. The extension itself sends nothing — the
-                    page cannot tell who you are, how many files you exported or whether you paid.
-                    Microsoft processes this data under its
-                    <a href="https://privacy.microsoft.com/privacystatement" class="fg-link">privacy statement</a>.
+                    Universal Event Tracking (UET) to measure our ad campaigns. UET sets cookies,
+                    and Microsoft receives your IP address, browser details, the pages you visit
+                    and any click on a link to the Chrome Web Store. When you uninstall FinGrab,
+                    your browser opens fingrab.app/goodbye; if you click a reason there, that
+                    answer is sent to UET as well. The extension itself sends nothing — not how
+                    many files you exported, not whether you paid. You can block these cookies in
+                    your browser or limit ad personalisation in Microsoft's ad settings. Microsoft
+                    processes this data under its
+                    <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener noreferrer" class="fg-link">privacy statement</a>.
                 </p>
             </div>
         </section>
@@ -129,8 +131,9 @@
             <h3 class="col-span-12 text-h3 font-semibold tracking-tight lg:col-span-4">6. Data Retention</h3>
             <div class="col-span-12 max-w-measure text-ink-2 lg:col-span-7">
                 <p>
-                    Because FinGrab collects no personal data, there is nothing to retain or delete on
-                    our side. Exported CSV files are saved to your local device and remain fully under
+                    Because the FinGrab extension collects no personal data, there is nothing to
+                    retain or delete on our side. Data collected on this website by UET is retained
+                    by Microsoft (Section 5). Exported CSV files are saved to your local device and remain fully under
                     your control.
                 </p>
             </div>
@@ -142,12 +145,13 @@
                 <p class="mb-4">
                     If you are located in the European Economic Area, you have rights under the General
                     Data Protection Regulation (GDPR) including access, rectification, erasure,
-                    restriction, portability, and the right to object. Because FinGrab processes no
-                    personal data, these rights have no practical application to FinGrab's own
-                    operations.
+                    restriction, portability, and the right to object. The FinGrab extension processes
+                    no personal data, so for the extension these rights have no practical
+                    application. For data collected on this website through UET, you can exercise
+                    them with us or with Microsoft.
                 </p>
                 <p>
-                    For data processed by Yahoo Finance or ExtPay, please contact those services
+                    For data processed by Yahoo Finance, ExtPay or Microsoft, please contact those services
                     directly via their respective privacy policies linked in Section 4.
                 </p>
             </div>

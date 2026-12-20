@@ -59,7 +59,7 @@ import { FIREFOX_URL, STORE_URL } from '../config.js'
 
 const answered = ref(false)
 
-// The buttons leave the page with the first click, so one answer per visit.
+// The list is replaced after the first click, so one answer per visit.
 const answer = key => {
     answered.value = true
     // The UET snippet in index.html adopts a queue that exists before it loads.

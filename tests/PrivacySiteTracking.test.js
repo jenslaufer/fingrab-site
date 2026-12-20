@@ -19,7 +19,14 @@ describe('Privacy policy — the website', () => {
     })
 
     it('says the uninstall survey answer goes there, and nothing from the extension', () => {
-        expect(text()).toMatch(/uninstall/i)
+        expect(text()).toMatch(/fingrab\.app\/goodbye/)
         expect(text()).toMatch(/extension itself sends nothing/i)
+    })
+
+    // Review of #34: "the page cannot tell who you are" was false — UET sets
+    // cookies and receives the IP. Do not claim anonymity for the site.
+    it('does not claim the site is anonymous', () => {
+        expect(text()).toMatch(/cookies/i)
+        expect(text()).not.toMatch(/cannot tell who you are/i)
     })
 })
