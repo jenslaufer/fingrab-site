@@ -79,6 +79,9 @@ export const EXTENSION_PERMISSIONS = [
 export const STORE_URL =
     'https://chromewebstore.google.com/detail/fingrab%E2%80%93yahoo-finance-exp/blajbhgoiomncfkpcfgiibcicifklgpm'
 
+/** The FinGrab listing on addons.mozilla.org (public since 2.0.10). */
+export const FIREFOX_URL = 'https://addons.mozilla.org/en-US/firefox/addon/fingrabyahoo-finance-csv-expor/'
+
 export const SITE_URL = 'https://fingrab.app'
 
 /**

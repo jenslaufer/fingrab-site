@@ -26,8 +26,12 @@
 
         <section v-else class="max-w-measure py-12">
             <p class="text-lead text-ink">Thank you — that helps.</p>
+            <!-- data-no-conversion: index.html would otherwise count a click
+                 here as the add_to_chrome conversion Bing bids on. -->
             <p class="mt-4 text-ink-2">
-                Changed your mind? <a :href="STORE_URL" class="fg-link">Reinstall FinGrab</a>.
+                Changed your mind? Reinstall FinGrab for
+                <a :href="STORE_URL" class="fg-link" data-no-conversion>Chrome</a> or
+                <a :href="FIREFOX_URL" class="fg-link" data-no-conversion>Firefox</a>.
             </p>
         </section>
     </main>
@@ -51,12 +55,12 @@ export const REASONS = [
 <script setup>
 import { ref } from 'vue'
 import { useHead } from '@unhead/vue'
-import { STORE_URL } from '../config.js'
+import { FIREFOX_URL, STORE_URL } from '../config.js'
 
 const answered = ref(false)
 
+// The buttons leave the page with the first click, so one answer per visit.
 const answer = key => {
-    if (answered.value) return
     answered.value = true
     // The UET snippet in index.html adopts a queue that exists before it loads.
     window.uetq = window.uetq || []

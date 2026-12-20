@@ -2,7 +2,7 @@
     <main class="fg-wrap pt-16 pb-24 md:pt-24 md:pb-32">
         <header class="border-b border-line pb-16">
             <div class="mb-8 flex flex-wrap gap-x-8 gap-y-2">
-                <p class="fg-label">Last updated: March 5, 2026</p>
+                <p class="fg-label">Last updated: December 20, 2026</p>
                 <h1 class="fg-label order-first">FinGrab</h1>
             </div>
             <h2 class="text-display font-semibold">Privacy Policy</h2>
@@ -111,6 +111,16 @@
                 <p>
                     FinGrab contains no analytics, crash reporting, advertising SDKs, or any other
                     tracking mechanism. No usage data is collected in any form.
+                </p>
+                <p class="mt-4">
+                    This website, fingrab.app, is different: it loads Microsoft Advertising's
+                    Universal Event Tracking (UET) to measure our ad campaigns. Microsoft receives
+                    your visit and, if you click "Add to Chrome", that click. When you uninstall
+                    FinGrab, your browser opens fingrab.app/goodbye; if you click a reason there,
+                    that answer is sent to UET as well. The extension itself sends nothing — the
+                    page cannot tell who you are, how many files you exported or whether you paid.
+                    Microsoft processes this data under its
+                    <a href="https://privacy.microsoft.com/privacystatement" class="fg-link">privacy statement</a>.
                 </p>
             </div>
         </section>
