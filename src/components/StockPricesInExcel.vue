@@ -119,7 +119,7 @@
 <script setup>
 import { useHead } from '@unhead/vue'
 import { findArticle } from '../blog/articles.js'
-import { FREE_EXPORTS, STORE_URL } from '../config.js'
+import { FREE_EXPORTS, PLAN_PRICES, STORE_URL } from '../config.js'
 import { STILLS } from '../stills.js'
 import { faqPage, ldScript } from '../structuredData.js'
 import ArticleIndex from './ArticleIndex.vue'
@@ -186,7 +186,7 @@ const alternatives = [
 const faqs = [
     {
         q: 'Is FinGrab free?',
-        a: `Yes, to start: you get ${FREE_EXPORTS} free exports — no signup, no credit card, and every time range from six months to maximum history is open on them. If it earns a place in your workflow, Pro lifts the export count.`,
+        a: `Yes, to start: you get ${FREE_EXPORTS} free exports — no signup, no credit card, and every time range from six months to maximum history is open on them. If it earns a place in your workflow, Pro lifts the export count: ${PLAN_PRICES}.`,
     },
     {
         q: 'Do I need an API key or a Yahoo account?',
