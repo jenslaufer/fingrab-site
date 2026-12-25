@@ -83,7 +83,7 @@ Powerful for apps, overkill for spreadsheets: API keys, request limits, JSON par
 
 ### Is FinGrab free?
 
-Yes, to start: you get 5 free exports — no signup, no credit card, and every time range from six months to maximum history is open on them. If it earns a place in your workflow, Pro lifts the export count.
+Yes, to start: you get 5 free exports — no signup, no credit card, and every time range from six months to maximum history is open on them. If it earns a place in your workflow, Pro lifts the export count: $29 once or $4 per month.
 
 ### Do I need an API key or a Yahoo account?
 

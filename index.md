@@ -148,7 +148,7 @@ Robert El Hussein · Chrome Web Store
 
 Is FinGrab free? 
 
-Yes. 6 months of prices are free, always, in every interval. 1 Year, 2 Years, 5 Years and full history: 5 free exports, then the paid plan. No signup required.
+Yes. 6 months of prices are free, always, in every interval. 1 Year, 2 Years, 5 Years and full history: 5 free exports, then the paid plan: $29 once or $4 per month. No signup required.
 
 What data formats are supported? 
 
