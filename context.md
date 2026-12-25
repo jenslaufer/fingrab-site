@@ -28,6 +28,7 @@ Content is managed in `src/main.js` within the router configuration. This includ
 - `npm run build`: Build for production (output to `dist/`). Runs `prebuild` first.
 - `npm run preview`: Preview the production build locally.
 - `npm test`: Run the vitest suite.
+- `npm run verify:prices`: Compare `PLANS` in `src/config.js` with the plans ExtPay sells. Run it after a price change.
 
 ## SSG Prerender Pipeline
 The blog is prerendered to static HTML at clean URLs so crawlers see real content (no SPA soft-404s). Two stages, one source of truth — `src/blog/articles.js`:

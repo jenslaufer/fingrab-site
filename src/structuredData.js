@@ -28,7 +28,7 @@ export const siteGraph = {
             browserRequirements: 'Google Chrome',
             installUrl: STORE_URL,
             publisher: { '@id': ORG_ID },
-            // The only price the repo knows: installing and the free exports.
+            // Installing and the free exports. The paid plan is in the FAQ.
             offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
         },
     ],
