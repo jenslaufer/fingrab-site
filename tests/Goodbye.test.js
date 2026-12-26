@@ -10,6 +10,7 @@ import { readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import Goodbye, { REASONS } from '../src/components/Goodbye.vue'
 import { routes } from '../src/routes.js'
+import { STORE_URL, FIREFOX_URL } from '../src/config.js'
 
 const mountPage = () => {
     const head = createHead()
@@ -85,5 +86,54 @@ describe('Goodbye — routing', () => {
     it('is not in the sitemap', () => {
         const sitemap = readFileSync(resolve(process.cwd(), 'public/sitemap.xml'), 'utf-8')
         expect(sitemap).not.toContain('goodbye')
+    })
+})
+
+describe('Goodbye — after the answer', () => {
+    const answered = async () => {
+        const { wrapper } = mountPage()
+        await wrapper.find('[data-reason="reinstall"]').trigger('click')
+        return wrapper
+    }
+
+    it('offers a way back for both browsers the extension ships to', async () => {
+        const hrefs = (await answered()).findAll('a').map(a => a.attributes('href'))
+        expect(hrefs).toContain(STORE_URL)
+        expect(hrefs).toContain(FIREFOX_URL)
+    })
+
+    // index.html counts every click on a Chrome Web Store link as the
+    // add_to_chrome conversion Bing bids on. Someone who just uninstalled is
+    // not a new customer.
+    it('keeps its reinstall links out of the conversion count', async () => {
+        const links = (await answered()).findAll('a')
+        for (const a of links) expect(a.attributes()).toHaveProperty('data-no-conversion')
+
+        const html = readFileSync(resolve(process.cwd(), 'index.html'), 'utf-8')
+        const listener = html.match(/<script>(document\.addEventListener\("click"[\s\S]*?)<\/script>/)[1]
+        const fire = link => {
+            window.uetq = []
+            document.body.innerHTML = ''
+            document.body.append(link)
+            // eslint-disable-next-line no-new-func
+            new Function(listener)()
+            link.click()
+            return window.uetq.length
+        }
+        const plain = Object.assign(document.createElement('a'), { href: STORE_URL })
+        const marked = Object.assign(document.createElement('a'), { href: STORE_URL })
+        marked.setAttribute('data-no-conversion', '')
+        expect(fire(plain)).toBeGreaterThan(0)
+        expect(fire(marked)).toBe(0)
+    })
+})
+
+describe('Goodbye — the build', () => {
+    // The unit tests render the component; only dist proves GitHub Pages
+    // serves a real file (200) instead of the 404.html fallback.
+    it('prerenders /goodbye with noindex', () => {
+        const html = readFileSync(resolve(process.cwd(), 'dist/goodbye.html'), 'utf-8')
+        expect(html).toContain('Why did you leave?')
+        expect(html).toMatch(/<meta name="robots" content="noindex/)
     })
 })

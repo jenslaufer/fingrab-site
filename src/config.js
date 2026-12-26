@@ -26,6 +26,17 @@
 export const FREE_EXPORTS = 5
 
 /**
+ * What the paid plan costs. ExtPay sets the price, not this file: after a
+ * price change there, `npm run verify:prices` reports the difference.
+ */
+export const PLANS = [
+    { amountCents: 2900, currency: 'usd', interval: 'once', label: '$29 once' },
+    { amountCents: 400, currency: 'usd', interval: 'month', label: '$4 per month' },
+]
+
+export const PLAN_PRICES = PLANS.map(p => p.label).join(' or ')
+
+/**
  * The permissions the SHIPPED extension declares, with the purpose the privacy
  * page states for each.
  *
@@ -78,6 +89,9 @@ export const EXTENSION_PERMISSIONS = [
  */
 export const STORE_URL =
     'https://chromewebstore.google.com/detail/fingrab%E2%80%93yahoo-finance-exp/blajbhgoiomncfkpcfgiibcicifklgpm'
+
+/** The FinGrab listing on addons.mozilla.org (public since 2.0.10). */
+export const FIREFOX_URL = 'https://addons.mozilla.org/en-US/firefox/addon/fingrabyahoo-finance-csv-expor/'
 
 export const SITE_URL = 'https://fingrab.app'
 
