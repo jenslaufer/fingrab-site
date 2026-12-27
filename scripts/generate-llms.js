@@ -5,7 +5,7 @@ import { writeFileSync } from 'node:fs'
 import { resolve, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { articles } from '../src/blog/articles.js'
-import { FREE_EXPORTS, PRODUCT_SUMMARY, SITE_URL, STORE_URL } from '../src/config.js'
+import { FREE_EXPORTS, PLAN_PRICES, PRODUCT_SUMMARY, SITE_URL, STORE_URL } from '../src/config.js'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const outPath = resolve(__dirname, '../public/llms.txt')
@@ -18,7 +18,7 @@ const txt = `# FinGrab
 
 FinGrab adds a button to Yahoo Finance quote pages (stocks, ETFs, indices). One click exports date, open, high, low, close, adjusted close and volume as CSV, in daily, weekly or monthly intervals. The data comes straight from Yahoo Finance and is processed locally in the browser. No signup, no API key.
 
-Pricing: 6 months of prices are free, always, in every interval. 1 year, 2 years, 5 years and full history: ${FREE_EXPORTS} free exports, then the paid plan. Payment runs through ExtPay.
+Pricing: 6 months of prices are free, always, in every interval. 1 year, 2 years, 5 years and full history: ${FREE_EXPORTS} free exports, then the paid plan: ${PLAN_PRICES}. Payment runs through ExtPay.
 
 ## Pages
 
