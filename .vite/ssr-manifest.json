@@ -1,6 +1,6 @@
 {
   "\u0000plugin-vue:export-helper": [
-    "/assets/Home-BXrkS_Xo.js",
+    "/assets/Home-DZxCMObl.js",
     "/assets/Home-CvT3Igqk.css"
   ],
   "\u0000vite/modulepreload-polyfill.js": [
@@ -22,7 +22,7 @@
     "/assets/inter-latin-wght-normal-Dx4kXJAl.woff2"
   ],
   "../../../../../demo/excel-demo.gif": [
-    "/assets/StockPricesInExcel-D7LG4fgP.js"
+    "/assets/StockPricesInExcel-DD9x1fO1.js"
   ],
   "index.html": [
     "/assets/inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2",
@@ -205,91 +205,91 @@
     "/assets/inter-latin-wght-normal-Dx4kXJAl.woff2"
   ],
   "src/blog/articles.js": [
-    "/assets/articles-CdXbBNdd.js"
+    "/assets/articles-adJrHC0J.js"
   ],
   "src/components/ArticleIndex.vue": [
-    "/assets/ArticleIndex-D-JxQFVt.js"
+    "/assets/ArticleIndex-VLCCOHsS.js"
   ],
   "src/components/BlogArticle.vue": [
-    "/assets/BlogArticle-DhycicBD.js"
+    "/assets/BlogArticle-eNLgIdDs.js"
   ],
   "src/components/BlogHome.vue": [
-    "/assets/BlogHome-B06LMqN9.js"
+    "/assets/BlogHome-Cf9Nc2O3.js"
   ],
   "src/components/FinGrabMark.vue": [
-    "/assets/StoreCta-eCxfbUT8.js"
+    "/assets/StoreCta-sxpnmbMP.js"
   ],
   "src/components/Goodbye.vue": [
-    "/assets/Goodbye-CMxafxWI.js"
+    "/assets/Goodbye-BB9mBu4C.js"
   ],
   "src/components/HeroSpecimen.vue": [
-    "/assets/Home-BXrkS_Xo.js",
+    "/assets/Home-DZxCMObl.js",
     "/assets/Home-CvT3Igqk.css"
   ],
   "src/components/HeroSpecimen.vue?vue&type=style&index=0&scoped=7241bc9e&lang.css": [
-    "/assets/Home-BXrkS_Xo.js",
+    "/assets/Home-DZxCMObl.js",
     "/assets/Home-CvT3Igqk.css"
   ],
   "src/components/Home.vue": [
-    "/assets/Home-BXrkS_Xo.js",
+    "/assets/Home-DZxCMObl.js",
     "/assets/Home-CvT3Igqk.css"
   ],
   "src/components/PrivacyPolicy.vue": [
-    "/assets/PrivacyPolicy-Bs4TQDYA.js"
+    "/assets/PrivacyPolicy-fIEksH7q.js"
   ],
   "src/components/RelatedArticles.vue": [
-    "/assets/RelatedArticles-BTT7WD8A.js"
+    "/assets/RelatedArticles-_htIKw7z.js"
   ],
   "src/components/ReviewWall.vue": [
-    "/assets/Home-BXrkS_Xo.js",
+    "/assets/Home-DZxCMObl.js",
     "/assets/Home-CvT3Igqk.css"
   ],
   "src/components/SectionHeading.vue": [
-    "/assets/StoreCta-eCxfbUT8.js"
+    "/assets/StoreCta-sxpnmbMP.js"
   ],
   "src/components/SiteFooter.vue": [
-    "/assets/StoreCta-eCxfbUT8.js"
+    "/assets/StoreCta-sxpnmbMP.js"
   ],
   "src/components/StepTabs.vue": [
-    "/assets/Home-BXrkS_Xo.js",
+    "/assets/Home-DZxCMObl.js",
     "/assets/Home-CvT3Igqk.css"
   ],
   "src/components/StepTabs.vue?vue&type=style&index=0&scoped=b553cc63&lang.css": [
-    "/assets/Home-BXrkS_Xo.js",
+    "/assets/Home-DZxCMObl.js",
     "/assets/Home-CvT3Igqk.css"
   ],
   "src/components/StockPricesInExcel.vue": [
-    "/assets/StockPricesInExcel-D7LG4fgP.js"
+    "/assets/StockPricesInExcel-DD9x1fO1.js"
   ],
   "src/components/StoreCta.vue": [
-    "/assets/StoreCta-eCxfbUT8.js"
+    "/assets/StoreCta-sxpnmbMP.js"
   ],
   "src/components/articles/BestFreeStockScreeners.vue": [
-    "/assets/BestFreeStockScreeners-oC-cB_tN.js"
+    "/assets/BestFreeStockScreeners-Cjs3u1mN.js"
   ],
   "src/components/articles/CompareStockPerformanceGuide.vue": [
-    "/assets/CompareStockPerformanceGuide-DwdFQbb5.js"
+    "/assets/CompareStockPerformanceGuide-CiaTluUQ.js"
   ],
   "src/components/articles/DownloadStockDataGoogleFinance.vue": [
-    "/assets/DownloadStockDataGoogleFinance-Ce7rOzBg.js"
+    "/assets/DownloadStockDataGoogleFinance-DpljtHVb.js"
   ],
   "src/components/articles/ExcelStockAnalysis.vue": [
-    "/assets/ExcelStockAnalysis-B-TFcJHr.js"
+    "/assets/ExcelStockAnalysis-jZlyxJaB.js"
   ],
   "src/components/articles/ExportYahooFinanceCsv.vue": [
-    "/assets/ExportYahooFinanceCsv-hKA3AlMT.js"
+    "/assets/ExportYahooFinanceCsv-RsrBIl1M.js"
   ],
   "src/components/articles/HistoricalStockPriceData.vue": [
-    "/assets/HistoricalStockPriceData-BCFuutwv.js"
+    "/assets/HistoricalStockPriceData-DvaL0jRI.js"
   ],
   "src/components/articles/StockPortfolioTrackerGoogleSheets.vue": [
-    "/assets/StockPortfolioTrackerGoogleSheets-DOhTghW2.js"
+    "/assets/StockPortfolioTrackerGoogleSheets-A_zOweG6.js"
   ],
   "src/components/articles/TechnicalAnalysisDataBeginners.vue": [
-    "/assets/TechnicalAnalysisDataBeginners-YYrXigPo.js"
+    "/assets/TechnicalAnalysisDataBeginners-Db9DEloI.js"
   ],
   "src/components/articles/YahooFinanceApiAlternatives.vue": [
-    "/assets/YahooFinanceApiAlternatives-0aFedjl3.js"
+    "/assets/YahooFinanceApiAlternatives-Ds_jYOl0.js"
   ],
   "src/config.js": [
     "/assets/inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2",
@@ -310,7 +310,7 @@
     "/assets/inter-latin-wght-normal-Dx4kXJAl.woff2"
   ],
   "src/reviews.js": [
-    "/assets/Home-BXrkS_Xo.js",
+    "/assets/Home-DZxCMObl.js",
     "/assets/Home-CvT3Igqk.css"
   ],
   "src/routes.js": [
@@ -323,7 +323,7 @@
     "/assets/inter-latin-wght-normal-Dx4kXJAl.woff2"
   ],
   "src/stills.js": [
-    "/assets/StoreCta-eCxfbUT8.js"
+    "/assets/StoreCta-sxpnmbMP.js"
   ],
   "src/structuredData.js": [
     "/assets/inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2",

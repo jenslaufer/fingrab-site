@@ -68,6 +68,18 @@ Real reviews from the Chrome Web Store.
 
 ★★★★★
 
+> “Works pretty well. That's the very reason why I'm writing this review and upgrading to the paid version! Keep up the good work!”
+
+Lucy WC Shum · Chrome Web Store
+
+★★★★★
+
+> “I recently started using FinGrab and have found it to be just the tool for collecting financial data. I would highly recommend this extension for anyone looking for accuracy and a usable format.”
+
+Barton Blankenburg · Chrome Web Store
+
+★★★★★
+
 > “Seems like it works perfectly”
 
 Marshall · Chrome Web Store
