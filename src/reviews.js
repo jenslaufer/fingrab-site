@@ -1,12 +1,15 @@
 /**
  * Every 5-star review on the FinGrab Chrome Web Store listing, newest first.
  *
- * Copied verbatim from the listing on 2026-09-30 (15 reviews: 13 at 5 stars,
- * one at 2, one at 1 — the homepage shows the 5-star ones). Wendy Levan's
+ * Copied verbatim from the listing on 2026-09-30, the two December reviews
+ * added on 2026-12-18 (19 ratings then: 16 at 5 stars, 15 of them with text
+ * in the store's review list — the homepage shows those). Wendy Levan's
  * review opens with a free-export count from an older free tier; the site
  * promises FREE_EXPORTS, so that sentence is cut and marked with an ellipsis. `tests/StoreReviews.test.js` guards both.
  */
 export const STORE_REVIEWS = [
+    { author: 'Lucy WC Shum', date: '2026-12-16', rating: 5, quote: "Works pretty well. That's the very reason why I'm writing this review and upgrading to the paid version! Keep up the good work!" },
+    { author: 'Barton Blankenburg', date: '2026-12-02', rating: 5, quote: 'I recently started using FinGrab and have found it to be just the tool for collecting financial data. I would highly recommend this extension for anyone looking for accuracy and a usable format.' },
     { author: 'Marshall', date: '2026-09-11', rating: 5, quote: 'Seems like it works perfectly' },
     { author: 'Fatima Zara', date: '2026-08-17', rating: 5, quote: 'Perfect for quick weekend portfolio reviews. Pulling historical numbers for a quick sanity check takes no effort at all.' },
     { author: 'Aunty hussena', date: '2026-08-14', rating: 5, quote: 'As a finance student, this tool saved me hours while working on my capstone research paper.' },
