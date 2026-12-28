@@ -129,6 +129,28 @@ data.to_csv("aapl.csv")</code></pre>
         </table>
     </div>
 
+    <h2>Can you link Yahoo Finance to Excel so it updates?</h2>
+    <p>
+        There is no official live connection between Yahoo Finance and Excel. What people call "linking" or
+        "syncing" is one of three things:
+    </p>
+    <ul>
+        <li>
+            <strong>Power Query web import (Method 2).</strong> Data → Refresh All reloads the page. It is the closest
+            thing to a link, and it breaks whenever Yahoo Finance changes its page.
+        </li>
+        <li>
+            <strong>Excel's own stock data.</strong> With a Microsoft 365 subscription, the
+            <a href="https://support.microsoft.com/en-us/office/stockhistory-function-1ac8b5b3-5f62-4d94-8ab8-7504ec7239a8" target="_blank" rel="noopener">STOCKHISTORY function</a>
+            returns daily prices inside Excel. The data does not come from Yahoo Finance, it updates only after the
+            trading day has ended, and Excel 2019 or 2021 without a subscription does not have it.
+        </li>
+        <li>
+            <strong>Repeat the export.</strong> Export a fresh CSV when you need new prices and replace the old
+            table. With FinGrab this takes a few seconds per ticker.
+        </li>
+    </ul>
+
     <h2>Opening the CSV in Excel</h2>
     <p>
         Import the file with Data → From Text/CSV instead of double-clicking it. Excel then shows a preview where
