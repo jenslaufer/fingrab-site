@@ -22,15 +22,15 @@ function mountHome() {
 }
 
 describe('Store reviews on the homepage', () => {
-    it('carries every 5-star review from the store listing (13 as of 2026-09-30)', () => {
-        expect(STORE_REVIEWS).toHaveLength(13)
+    it('carries every 5-star review with text from the store listing (15 as of 2026-12-18)', () => {
+        expect(STORE_REVIEWS).toHaveLength(15)
         expect(STORE_REVIEWS.every(r => r.rating === 5)).toBe(true)
     })
 
     it('renders one card per review, newest first', () => {
         const figures = mountHome().findAll('figure')
         expect(figures).toHaveLength(STORE_REVIEWS.length)
-        expect(figures[0].text()).toContain('Marshall')
+        expect(figures[0].text()).toContain('Lucy WC Shum')
         expect(figures.at(-1).text()).toContain('Robert El Hussein')
     })
 
