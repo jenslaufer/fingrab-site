@@ -26,7 +26,7 @@ describe('CSV guide answers the link/sync question', () => {
     it('never claims FinGrab updates Excel automatically', () => {
         const sentences = w.text().split(/(?<=[.!?:])\s*/).filter(s => s.includes('FinGrab'))
         for (const s of sentences) {
-            expect(s).not.toMatch(/\b(live|auto-?refresh|automatically updat|syncs?)\b/i)
+            expect(s).not.toMatch(/\b(live|auto-?refresh|automatically updat\w*|syncs?)\b/i)
         }
     })
 })
